@@ -1,6 +1,6 @@
 {
   "name": "react-justified-layout",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "Flickr's justified-layout as a React component",
   "main": "dist/index.js",
   "scripts": {
@@ -21,6 +21,11 @@
     "justified-layout"
   ],
   "author": "Dean Merchant <deanmerchant@gmail.com> (http://github.com/dean177)",
+  "contributors": [
+    "ivantumanov",
+    "ohtake",
+    "eiwi1101"
+  ],
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/Dean177/react-justified-layout/issues"
@@ -32,7 +37,7 @@
   },
   "peerDependencies": {
     "justified-layout": "^2.1.0",
-    "react": "^15.0.0"
+    "react": "15.x || 16.x"
   },
   "devDependencies": {
     "babel-cli": "^6.7.5",
